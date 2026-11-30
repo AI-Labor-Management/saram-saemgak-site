@@ -1,1 +1,0 @@
-import{j as t}from"./index-CjdW6wMv.js";import o from"./EmploymentContractForm-C_44U5Xa.js";import"./contractChecklist-BjKycO2X.js";import"./SiteHeader-CgwtfeBN.js";import"./PublicTools-DayN3x_5.js";function e(){return t.jsx(o,{english:!0})}export{e as default};
