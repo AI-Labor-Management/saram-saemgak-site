@@ -7,5 +7,6 @@ Disallow: /admin
 Disallow: /invite
 Disallow: /apply
 Disallow: /reset-password
+Disallow: /app
 
 Sitemap: https://saram.dreamhelixion.com/sitemap.xml
