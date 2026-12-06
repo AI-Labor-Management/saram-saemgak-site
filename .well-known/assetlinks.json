@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.dreamhelixion.saram",
+      "sha256_cert_fingerprints": [
+        "69:84:6A:09:9D:56:69:77:C1:42:6A:F3:F9:1C:DD:6B:C6:F9:D6:65:DE:2A:22:A8:53:D5:77:D8:74:CD:82:58"
+      ]
+    }
+  }
+]
