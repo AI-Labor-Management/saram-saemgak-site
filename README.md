@@ -2,7 +2,7 @@
 
 자동으로 올린 빌드 결과입니다. 직접 고치지 마세요.
 
-- 원본: AI-Labor-Management/saram-saemgak (비공개) `81baad8`
-- 올린 날: 2026-12-07T02:33:40.333Z
+- 원본: AI-Labor-Management/saram-saemgak (비공개) `90a6f9c`
+- 올린 날: 2026-12-07T04:57:52.373Z
 - 주소: https://saram.dreamhelixion.com/
 - 다시 올리기: 원본 저장소에서 `npm run publish:pages`
